@@ -108,6 +108,8 @@ module "gke" {
   monitoring_enable_observability_relay   = var.monitoring_enable_observability_relay
   monitoring_enabled_components           = var.monitoring_enabled_components
 
+  logging_enabled_components = var.logging_enabled_components
+
   enable_confidential_nodes = var.enable_confidential_nodes
 
   // We never use the default service account for the cluster. The default
